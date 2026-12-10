@@ -1,0 +1,7 @@
+*.log
+*.old
+*.bak
+registry-backup.json
+wifi-power-backup.json
+power-backup-*.json
+powercfg-before.txt
